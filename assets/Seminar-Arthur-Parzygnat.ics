@@ -3,13 +3,6 @@ METHOD:PUBLISH
 PRODID:-//meeting.tencent.com//iCalendar
 VERSION:2.0
 BEGIN:VEVENT
-DESCRIPTION:Zhian Jia invites you to a meeting on Tencent Meeting\nMeeting 
- Topic: Mathematical and Theoretical Physics Seminar-Arthur Parzygnat\nTime:
-  2026/12/09 20:00-21:00 (GMT+08:00) China Standard Time - Beijing\n\nClick 
- the link to join the meeting or to add it to your meeting list:\nhttps://me
- eting.tencent.com/dm/ocNz9l8Thh9w\n\n#TencentMeeting：172-378-114\nMeeting P
- assword: 1927\n\nCopy this invitation and open in Tencent Meeting app (V2.1
- 3 or later) to join the meeting
 DTSTART:20261209T120000Z
 DTEND:20261209T130000Z
 CLASS:PUBLIC
@@ -19,7 +12,7 @@ DTSTAMP:20261209T120000Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
-LOCATION:https://meeting.tencent.com/dm/ocNz9l8Thh9w
+LOCATION:https://mit.zoom.us/j/91628175106
 SUMMARY:Mathematical and Theoretical Physics Seminar-Arthur Parzygnat
 X-MICROSOFT-CDO-APPT-SEQUENCE:1
 X-MICROSOFT-CDO-OWNERAPPTID:-1
